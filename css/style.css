@@ -79,7 +79,7 @@ ul li {
 
 /* Nút bấm CSKH 24/7 động nổi bật trong .hIm02 */
 #header .hIm02 a.btn-cskh-247 {
-  margin-left: 100px; /* Dời nút sang trái để không che logo, có thể tăng lên -16px hoặc -20px nếu muốn nhích thêm */
+  margin-left: 100px;
   position: relative;
   display: inline-flex;
   align-items: center;
@@ -211,6 +211,7 @@ ul li {
 
 @media screen and (max-width: 767.98px) {
   #header .hIm02 a.btn-cskh-247 {
+    margin: -10px;
     width: auto;
     min-width: 118px;
     padding: 16px 26px;
