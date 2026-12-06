@@ -73,8 +73,8 @@ ul li {
 
 #header .logo img {
   display: block;
-  width: 330px;
-  padding: 15px;
+  width: 250px;
+  padding: 10px;
 }
 
 /* Nút bấm CSKH 24/7 động nổi bật trong .hIm02 */
@@ -92,7 +92,7 @@ ul li {
   border: 2px solid #fff3a1;
   background: linear-gradient(135deg, #ed1b1c 0%, #b91c1c 55%, #ff512f 100%);
   color: #f4fe65;
-  font-size: 32px;
+  font-size: 26px;
   font-weight: 800;
   letter-spacing: 0.5px;
   text-transform: uppercase;
