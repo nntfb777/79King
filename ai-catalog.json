@@ -9,7 +9,7 @@
       "displayName": "79King Official Landing Page",
       "type": "application/agent-card+json",
       "url": "https://79king.ai/",
-      "description": "Trang chủ cung cấp link truy cập tốc độ cao, tải app và hỗ trợ chính thức của 79King.",
+      "description": "79King 🎖️ Sân chơi giải trí uy tín, được đông đảo người chơi tin tưởng. Hệ sinh thái giải trí toàn diện với Casino, Bắn cá, Thể thao, Slot game - Nổ hũ và Xổ số cực hấp dẫn. Trang chủ cung cấp link đăng nhập và đăng ký 79King chính thức.",
       "representativeQueries": [
         "link vào 79king chính thức",
         "tải app 79king",
@@ -17,29 +17,520 @@
       ]
     },
     {
-      "identifier": "urn:air:79king.ai:categories:main",
-      "displayName": "79King Game Categories",
+      "identifier": "urn:air:79king.ai:page:ban-ca:ban-ca-long-vuong-79king",
+      "displayName": "Bắn Cá Long Vương 79King – Chinh Phục Thủy Cung Săn Rồng Vàng",
       "type": "application/agent-card+json",
-      "url": "https://79king.ai/chuyen-muc/no-hu.html",
-      "description": "Các chuyên mục giải trí tại 79King gồm Nổ hũ, Bắn cá, Casino, Game bài, Xổ số, Đá gà và Thể thao.",
+      "url": "https://79king.ai/ban-ca/ban-ca-long-vuong-79king.html",
+      "description": "Khám phá siêu phẩm Bắn Cá Long Vương 79King với đồ họa thủy cung 3D ấn tượng, hệ thống vũ khí Rồng Thần uy lực và cơ hội săn hũ Long Vương nhân thưởng gấp bội.",
       "representativeQueries": [
-        "nổ hũ 79king",
-        "bắn cá 79king",
-        "casino 79king",
-        "thể thao 79king"
+        "bắn cá long vương 79king – chinh phục thủy cung săn rồng vàng",
+        "bắn cá long vương 79king – chinh phục thủy cung săn rồng vàng 79king"
       ]
     },
     {
-      "identifier": "urn:air:79king.ai:support:guides",
-      "displayName": "79King Support & Guides",
+      "identifier": "urn:air:79king.ai:page:ban-ca:ban-ca-vang-79king",
+      "displayName": "Bắn Cá Vàng 79King – Dòng Game Săn Cá Đổi Thưởng Hàng Đầu",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/ban-ca/ban-ca-vang-79king.html",
+      "description": "Khám phá siêu phẩm Bắn Cá Vàng 79King với đồ họa sắc nét, hệ sinh thái biển đa dạng, sự kiện đua top độc quyền cùng hướng dẫn 4 bước săn cá hiệu quả cho tân binh.",
+      "representativeQueries": [
+        "bắn cá vàng 79king – dòng game săn cá đổi thưởng hàng đầu",
+        "bắn cá vàng 79king – dòng game săn cá đổi thưởng hàng đầu 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:ban-ca:meo-ban-ca-doi-thuong-79king",
+      "displayName": "Bí Quyết Bắn Cá Đổi Thưởng 79King – 5 Chiến Thuật Săn Xu Hiệu Quả",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/ban-ca/meo-ban-ca-doi-thuong-79king.html",
+      "description": "Tổng hợp 5 mẹo bắn cá đổi thưởng cực chuẩn tại 79King: kỹ thuật bắn ria, bắn băng bi dội tường, chọn thời điểm xả đạn săn Boss và quản lý vốn hiệu quả cho người mới.",
+      "representativeQueries": [
+        "bí quyết bắn cá đổi thưởng 79king – 5 chiến thuật săn xu hiệu quả",
+        "bí quyết bắn cá đổi thưởng 79king – 5 chiến thuật săn xu hiệu quả 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:casino:baccarat-ae-sexy-79king",
+      "displayName": "Baccarat AE Sexy 79King – Chơi Casino Trực Tuyến Nhận Thưởng Nhanh",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/casino/baccarat-ae-sexy-79king.html",
+      "description": "Khám phá sảnh Baccarat AE Sexy tại 79King với Dealer người thật chuyên nghiệp, luật chơi chi tiết, bảng quy tắc rút lá bài thứ 3 và hướng dẫn 4 bước tham gia dễ hiểu.",
+      "representativeQueries": [
+        "baccarat ae sexy 79king – chơi casino trực tuyến nhận thưởng nhanh",
+        "baccarat ae sexy 79king – chơi casino trực tuyến nhận thưởng nhanh 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:casino:dg-casino-79king",
+      "displayName": "DG Casino 79King – Sân Chơi Live Casino Được Săn Đón Nhất",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/casino/dg-casino-79king.html",
+      "description": "Khám phá sảnh DG Casino (Dream Gaming) tại 79King: công nghệ phát sóng trực tiếp sắc nét, dàn Dealer chuyên nghiệp, đa dạng bàn cược Baccarat, Rồng Hổ, Roulette.",
+      "representativeQueries": [
+        "dg casino 79king – sân chơi live casino được săn đón nhất",
+        "dg casino 79king – sân chơi live casino được săn đón nhất 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:casino:huong-dan-choi-sicbo-79king",
+      "displayName": "Hướng Dẫn Chơi Sicbo 79King & 5 Công Thức Soi Cầu Tài Xỉu Chuẩn",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/casino/huong-dan-choi-sicbo-79king.html",
+      "description": "Hướng dẫn chi tiết cách chơi Sicbo (Tài Xỉu) tại Casino 79King: giải thích các cửa cược phổ biến, tỷ lệ trả thưởng và 5 công thức soi cầu Tài Xỉu hiệu quả cho tân binh.",
+      "representativeQueries": [
+        "hướng dẫn chơi sicbo 79king & 5 công thức soi cầu tài xỉu chuẩn",
+        "hướng dẫn chơi sicbo 79king & 5 công thức soi cầu tài xỉu chuẩn 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:casino:wm-casino-79king",
+      "displayName": "WM Casino 79King – Đỉnh Cao Live Casino Ngay Trong Tầm Tay",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/casino/wm-casino-79king.html",
+      "description": "Đánh giá chi tiết sảnh WM Casino tại 79King: giao diện sang trọng, tính năng đặt cược đa bàn cùng lúc, dàn Dealer chuyên nghiệp và chính sách hoàn trả mỗi ngày.",
+      "representativeQueries": [
+        "wm casino 79king – đỉnh cao live casino ngay trong tầm tay",
+        "wm casino 79king – đỉnh cao live casino ngay trong tầm tay 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:chuyen-muc:ban-ca",
+      "displayName": "Bắn Cá 79King – Chinh Phục Đại Dương Săn Thưởng Đỉnh Cao",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/chuyen-muc/ban-ca.html",
+      "description": "Khám phá Bắn Cá 79King với đồ họa 3D đại dương chân thực, hệ thống vũ khí đa dạng, săn Boss nổ hũ xu vàng mỗi ngày cùng cơ chế đổi thưởng minh bạch, nạp rút 24/7.",
+      "representativeQueries": [
+        "bắn cá 79king – chinh phục đại dương săn thưởng đỉnh cao",
+        "bắn cá 79king – chinh phục đại dương săn thưởng đỉnh cao 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:chuyen-muc:casino",
+      "displayName": "Casino 79King – Sảnh Giải Trí Trực Tuyến Đẳng Cấp",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/chuyen-muc/casino.html",
+      "description": "Khám phá sảnh Casino 79King với loạt tựa game kinh điển được yêu thích nhất như Mậu Binh, Tài Xỉu, Ba Cây, Liêng cùng đồ họa sắc nét và cơ chế trả thưởng siêu tốc.",
+      "representativeQueries": [
+        "casino 79king – sảnh giải trí trực tuyến đẳng cấp",
+        "casino 79king – sảnh giải trí trực tuyến đẳng cấp 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:chuyen-muc:da-ga",
+      "displayName": "Đá Gà 79King – Sảnh Trực Tiếp Đỉnh Cao, Kèo Cược Hấp Dẫn",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/chuyen-muc/da-ga.html",
+      "description": "Khám phá sảnh Đá gà 79King với hàng trăm trận đấu đỉnh cao mỗi ngày, phát sóng sắc nét, tỷ lệ kèo cược đa dạng, trả thưởng minh bạch và bảo mật an toàn tuyệt đối.",
+      "representativeQueries": [
+        "đá gà 79king – sảnh trực tiếp đỉnh cao, kèo cược hấp dẫn",
+        "đá gà 79king – sảnh trực tiếp đỉnh cao, kèo cược hấp dẫn 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:chuyen-muc:game-bai",
+      "displayName": "Game Bài 79King – Sảnh Đánh Bài Đổi Thưởng 3D Đẳng Cấp",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/chuyen-muc/game-bai.html",
+      "description": "Khám phá sảnh Game Bài 79King hội tụ đầy đủ Tiến Lên Miền Nam, Phỏm, Sâm Lốc, Mậu Binh, Poker, Xì Dách. Bàn chơi 3D mượt mà, chống gian lận tuyệt đối, nạp rút 24/7.",
+      "representativeQueries": [
+        "game bài 79king – sảnh đánh bài đổi thưởng 3d đẳng cấp",
+        "game bài 79king – sảnh đánh bài đổi thưởng 3d đẳng cấp 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:chuyen-muc:no-hu",
+      "displayName": "Nổ Hũ 79King",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/chuyen-muc/no-hu.html",
+      "description": "Khám phá Nổ hũ 79King với đồ họa 3D sắc nét, bảo mật SSL 256-bit hiện đại, cơ chế quay thưởng minh bạch cùng cơ hội trúng Jackpot giá trị cực lớn.",
+      "representativeQueries": [
+        "nổ hũ 79king",
+        "nổ hũ 79king 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:chuyen-muc:the-thao",
+      "displayName": "Thể Thao 79King – Sảnh Cá Cược Thể Thao Trực Tuyến Đỉnh Cao",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/chuyen-muc/the-thao.html",
+      "description": "Khám phá sảnh Thể Thao 79King với hàng nghìn giải đấu bóng đá, bóng chuyền, thể thao ảo mỗi ngày. Hơn 20 mã kèo cập nhật siêu tốc, kết toán tức thì và nạp rút chỉ 2 phút.",
+      "representativeQueries": [
+        "thể thao 79king – sảnh cá cược thể thao trực tuyến đỉnh cao",
+        "thể thao 79king – sảnh cá cược thể thao trực tuyến đỉnh cao 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:chuyen-muc:xo-so",
+      "displayName": "Xổ Số 79King – Sảnh Lô Đề Trực Tuyến Tỷ Lệ Thưởng Cao",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/chuyen-muc/xo-so.html",
+      "description": "Trải nghiệm Xổ số 79King với đa dạng loại hình như Xổ số 3 miền, Xổ số điện toán, Keno, Mega 6/45, Max 4D. Tỷ lệ trả thưởng cao lên đến 1:99, bảo mật tuyệt đối và thanh toán tức thì.",
+      "representativeQueries": [
+        "xổ số 79king – sảnh lô đề trực tuyến tỷ lệ thưởng cao",
+        "xổ số 79king – sảnh lô đề trực tuyến tỷ lệ thưởng cao 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:da-ga:da-ga-cua-sat-79king",
+      "displayName": "Đá Gà Cựa Sắt 79King – Tốc Độ Cao, Kịch Tính Từng Khoảnh Khắc",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/da-ga/da-ga-cua-sat-79king.html",
+      "description": "Tìm hiểu hình thức Đá gà cựa sắt tại 79King: đặc điểm cựa sắt và cựa dao, cách trọng tài phân định thắng thua và lưu ý trước khi vào kèo.",
+      "representativeQueries": [
+        "đá gà cựa sắt 79king – tốc độ cao, kịch tính từng khoảnh khắc",
+        "đá gà cựa sắt 79king – tốc độ cao, kịch tính từng khoảnh khắc 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:da-ga:da-ga-thomo-79king",
+      "displayName": "Đá Gà Thomo 79King – Trực Tiếp Trường Gà Sắc Nét Từng Giây",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/da-ga/da-ga-thomo-79king.html",
+      "description": "Khám phá sảnh Đá gà Thomo tại 79King với đường truyền phát sóng trực tiếp từ trường gà Campuchia, đa dạng cửa cược Meron, Wala, BDD và thanh toán siêu tốc.",
+      "representativeQueries": [
+        "đá gà thomo 79king – trực tiếp trường gà sắc nét từng giây",
+        "đá gà thomo 79king – trực tiếp trường gà sắc nét từng giây 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:da-ga:kinh-nghiem-xem-tuong-ga-79king",
+      "displayName": "Kinh Nghiệm Xem Tướng Gà & Soi Kèo Đá Gà 79King",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/da-ga/kinh-nghiem-xem-tuong-ga-79king.html",
+      "description": "Tổng hợp 4 kinh nghiệm quan sát tướng gà, thần thái chiến kê trước giờ nhập sới và cách quản lý vốn hiệu quả khi tham gia Đá gà 79King.",
+      "representativeQueries": [
+        "kinh nghiệm xem tướng gà & soi kèo đá gà 79king",
+        "kinh nghiệm xem tướng gà & soi kèo đá gà 79king 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:game-bai:mau-binh-79king",
+      "displayName": "Mậu Binh 79King – Đấu Trí Xếp 3 Chi Đỉnh Cao",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/game-bai/mau-binh-79king.html",
+      "description": "Hướng dẫn chơi Mậu Binh (Binh Xập Xám) tại 79King: thứ tự mạnh yếu các liên kết bài, quy tắc so 3 chi và bí quyết xếp bài tối ưu tỷ lệ thắng.",
+      "representativeQueries": [
+        "mậu binh 79king – đấu trí xếp 3 chi đỉnh cao",
+        "mậu binh 79king – đấu trí xếp 3 chi đỉnh cao 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:game-bai:phom-ta-la-79king",
+      "displayName": "Phỏm Tá Lả 79King – Đấu Trí Câu Bài, Giữ Chốt Cực Căng",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/game-bai/phom-ta-la-79king.html",
+      "description": "Tìm hiểu cách chơi Phỏm (Tá Lả) tại 79King: quy tắc hạ phỏm, tính điểm móm, luật đền làng và 4 bí quyết câu bài, chạy điểm hiệu quả.",
+      "representativeQueries": [
+        "phỏm tá lả 79king – đấu trí câu bài, giữ chốt cực căng",
+        "phỏm tá lả 79king – đấu trí câu bài, giữ chốt cực căng 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:game-bai:tien-len-mien-nam-79king",
+      "displayName": "Tiến Lên Miền Nam 79King – Nhịp Ván Nhanh, Luật Chặt Chuẩn Xác",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/game-bai/tien-len-mien-nam-79king.html",
+      "description": "Khám phá sảnh Tiến Lên Miền Nam 79King với nhịp ván nhanh, bàn chơi minh bạch, luật chặt heo chuẩn xác và 4 kinh nghiệm nhớ bài giúp làm chủ ván đấu.",
+      "representativeQueries": [
+        "tiến lên miền nam 79king – nhịp ván nhanh, luật chặt chuẩn xác",
+        "tiến lên miền nam 79king – nhịp ván nhanh, luật chặt chuẩn xác 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:ho-tro:doi-tac-hop-tac",
+      "displayName": "Đối Tác Hợp Tác – Mô Hình Liên Doanh 79KING",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/ho-tro/doi-tac-hop-tac.html",
+      "description": "Chương trình Đối tác Hợp tác & Tuyển đại lý toàn quốc của 79king.ai. Không cần vốn đầu tư, hoa hồng hấp dẫn lên đến 0.3%, thanh toán minh bạch và hỗ trợ 24/7.",
+      "representativeQueries": [
+        "đối tác hợp tác – mô hình liên doanh 79king",
+        "đối tác hợp tác – mô hình liên doanh 79king 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:ho-tro:huong-dan-gui-tien",
+      "displayName": "Làm Thế Nào Để Gửi Tiền Tại 79KING",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/ho-tro/huong-dan-gui-tien.html",
+      "description": "Hướng dẫn chi tiết các bước gửi tiền trực tuyến tại 79king.ai. Hỗ trợ nạp tiền tối thiểu từ 10.000 VNĐ đến 30 tỷ VNĐ, mã hóa bảo mật cao và lên điểm tức thì.",
+      "representativeQueries": [
+        "làm thế nào để gửi tiền tại 79king",
+        "làm thế nào để gửi tiền tại 79king 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:ho-tro:huong-dan-rut-tien",
+      "displayName": "Cách Rút Tiền Tại 79KING",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/ho-tro/huong-dan-rut-tien.html",
+      "description": "Hướng dẫn chi tiết cách rút tiền trực tuyến tại 79king.ai. Quy đổi 1 điểm = 1.000 VNĐ, hạn mức từ 100.000 VNĐ đến 3 tỷ VNĐ cùng các quy định cược hợp lệ và hỗ trợ 24/7.",
+      "representativeQueries": [
+        "cách rút tiền tại 79king",
+        "cách rút tiền tại 79king 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:ho-tro:huong-dan",
+      "displayName": "Hướng dẫn",
       "type": "application/agent-card+json",
       "url": "https://79king.ai/ho-tro/huong-dan.html",
-      "description": "Hướng dẫn đăng ký, đăng nhập, nạp rút tiền, chính sách hoàn trả và kênh liên hệ hỗ trợ hội viên 79King.",
+      "description": "Hướng dẫn 79King được thiết kế rõ ràng, ngắn gọn, ai cũng có thể làm theo mà không cần kinh nghiệm, giúp bạn vào game 79King chỉ sau vài thao tác.",
       "representativeQueries": [
-        "hướng dẫn gửi tiền 79king",
-        "hướng dẫn rút tiền 79king",
-        "đăng ký đăng nhập 79king",
-        "liên hệ hỗ trợ 79king"
+        "hướng dẫn",
+        "hướng dẫn 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:ho-tro:lien-he",
+      "displayName": "Liên Hệ Với Chúng Tôi",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/ho-tro/lien-he.html",
+      "description": "Trung tâm dịch vụ khách hàng 79king.ai hoạt động 24/7 quanh năm. Liên hệ hỗ trợ trực tuyến thời gian thực hoặc qua kênh Telegram chính thức @vuanhacai_79king.",
+      "representativeQueries": [
+        "liên hệ với chúng tôi",
+        "liên hệ với chúng tôi 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:ho-tro:tin-tuc",
+      "displayName": "Tin tức",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/ho-tro/tin-tuc.html",
+      "description": "Cập nhật Tin Tức 79King giúp bạn nắm bắt kèo hot, sự kiện mới và ưu đãi sớm, từ đó chơi 79King lợi hơn và tăng cơ hội thắng lớn.",
+      "representativeQueries": [
+        "tin tức",
+        "tin tức 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:ho-tro:ve-chung-toi",
+      "displayName": "Về Chúng Tôi",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/ho-tro/ve-chung-toi.html",
+      "description": "Tìm hiểu về 79king.ai - Thương hiệu giải trí trực tuyến đăng ký hợp pháp tại Costa Rica, đạt chứng chỉ bảo mật quốc tế GEOTRUST cùng hệ sinh thái trò chơi công bằng, minh bạch.",
+      "representativeQueries": [
+        "về chúng tôi",
+        "về chúng tôi 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:huong-dan:79king-dang-nhap",
+      "displayName": "79King Đăng Nhập",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/huong-dan/79king-dang-nhap.html",
+      "description": "79King đăng nhập luôn nằm trong top từ khóa được người chơi tìm kiếm nhiều nhất. Xem ngay hướng dẫn 4 bước đăng nhập, cách xử lý khi bị chặn và khắc phục lỗi nhanh chóng.",
+      "representativeQueries": [
+        "79king đăng nhập",
+        "79king đăng nhập 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:huong-dan:cach-khac-phuc-loi-khong-dang-nhap-duoc-79king",
+      "displayName": "Cách Khắc Phục Lỗi Không Đăng Nhập Được 79King",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/huong-dan/cach-khac-phuc-loi-khong-dang-nhap-duoc-79king.html",
+      "description": "Tìm hiểu nguyên nhân khiến hội viên đăng nhập 79King thất bại và hướng dẫn khắc phục chi tiết: dùng link dự phòng, đổi DNS, dùng 1.1.1.1 và khôi phục mật khẩu.",
+      "representativeQueries": [
+        "cách khắc phục lỗi không đăng nhập được 79king",
+        "cách khắc phục lỗi không đăng nhập được 79king 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:huong-dan:cach-khac-phuc-tai-khoan-79king-bi-khoa",
+      "displayName": "Cách Khắc Phục Tài Khoản 79King Bị Khóa",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/huong-dan/cach-khac-phuc-tai-khoan-79king-bi-khoa.html",
+      "description": "Tìm hiểu nguyên nhân khiến tài khoản 79King bị khóa, hướng dẫn cách khắc phục nhanh chóng và các trường hợp bị khóa vĩnh viễn hội viên cần nắm rõ.",
+      "representativeQueries": [
+        "cách khắc phục tài khoản 79king bị khóa",
+        "cách khắc phục tài khoản 79king bị khóa 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:huong-dan:dang-ky-79king",
+      "displayName": "Đăng Ký 79King",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/huong-dan/dang-ky-79king.html",
+      "description": "Đăng ký 79King giúp bạn tiếp cận hàng loạt tiện ích giải trí hấp dẫn. Xem ngay hướng dẫn 5 bước tạo tài khoản, điều kiện đăng ký và giải đáp FAQ chi tiết.",
+      "representativeQueries": [
+        "đăng ký 79king",
+        "đăng ký 79king 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:huong-dan:huong-dan-cach-xoa-tai-khoan-79king",
+      "displayName": "Chính Sách Xóa Tài Khoản 79King – Lưu Ý Quan Trọng Cho Hội Viên",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/huong-dan/huong-dan-cach-xoa-tai-khoan-79king.html",
+      "description": "Giải đáp chính sách về việc xóa tài khoản 79King: hệ thống không hỗ trợ xóa vĩnh viễn tài khoản hội viên, các lý do thường gặp và phương án xử lý thay thế an toàn.",
+      "representativeQueries": [
+        "chính sách xóa tài khoản 79king – lưu ý quan trọng cho hội viên",
+        "chính sách xóa tài khoản 79king – lưu ý quan trọng cho hội viên 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:no-hu:no-hu-88-79king",
+      "displayName": "Nổ Hũ 88 79King – Trải Nghiệm Săn Hũ Đổi Thưởng & Mẹo Nổ Jackpot",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/no-hu/no-hu-88-79king.html",
+      "description": "Khám phá Nổ Hũ 88 79King với đa dạng phiên bản quay hũ đồ họa sắc nét, quỹ thưởng Jackpot giá trị cao cùng 3 mẹo quay thủ công, quản lý vốn săn hũ hiệu quả.",
+      "representativeQueries": [
+        "nổ hũ 88 79king – trải nghiệm săn hũ đổi thưởng & mẹo nổ jackpot",
+        "nổ hũ 88 79king – trải nghiệm săn hũ đổi thưởng & mẹo nổ jackpot 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:no-hu:no-hu-la-nhu-the-nao",
+      "displayName": "Nổ Hũ Là Như Thế Nào? Tại Sao Nên Chơi Nổ Hũ Tại 79King",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/no-hu/no-hu-la-nhu-the-nao.html",
+      "description": "Giải đáp chi tiết nổ hũ là như thế nào, lý do nên trải nghiệm quay hũ đổi thưởng tại 79King và những bí quyết quay hũ hiệu quả cho người mới.",
+      "representativeQueries": [
+        "nổ hũ là như thế nào? tại sao nên chơi nổ hũ tại 79king",
+        "nổ hũ là như thế nào? tại sao nên chơi nổ hũ tại 79king 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:no-hu:sanh-no-hu-fc-79king",
+      "displayName": "Đánh Giá Sảnh FC 79King – Sân Chơi Nổ Hũ Fa Chai Sôi Động & Bùng Nổ Thưởng",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/no-hu/sanh-no-hu-fc-79king.html",
+      "description": "Phân tích chi tiết sảnh nổ hũ FC (Fa Chai Gaming) tại 79King: ưu điểm đồ họa Á Đông bắt mắt, tính năng vòng quay thưởng đa dạng, top game hot và bí quyết săn Jackpot.",
+      "representativeQueries": [
+        "đánh giá sảnh fc 79king – sân chơi nổ hũ fa chai sôi động & bùng nổ thưởng",
+        "đánh giá sảnh fc 79king – sân chơi nổ hũ fa chai sôi động & bùng nổ thưởng 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:no-hu:sanh-no-hu-jili-79king",
+      "displayName": "Phân Tích Sảnh Trò Chơi JILI 79King – Sân Chơi Slot & Bắn Cá Hàng Đầu",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/no-hu/sanh-no-hu-jili-79king.html",
+      "description": "Phân tích chi tiết sảnh trò chơi JILI tại 79King: ưu điểm công nghệ, top siêu phẩm nổ hũ & bắn cá ăn khách nhất (Siêu Cấp Ace, Đế Quốc Hoàng Kim) và kinh nghiệm săn thưởng.",
+      "representativeQueries": [
+        "phân tích sảnh trò chơi jili 79king – sân chơi slot & bắn cá hàng đầu",
+        "phân tích sảnh trò chơi jili 79king – sân chơi slot & bắn cá hàng đầu 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:no-hu:sanh-no-hu-pg-79king",
+      "displayName": "Đánh Giá Sảnh PG 79King – Đỉnh Cao Nổ Hũ Đồ Họa 3D Hiện Đại",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/no-hu/sanh-no-hu-pg-79king.html",
+      "description": "Khám phá chi tiết sảnh nổ hũ PG (PG Soft) tại 79King: công nghệ đồ họa 3D mượt mà, cơ chế nhân thưởng liên hoàn, top game hot (Đường Mạt Chược, Kho Báu Aztec) và mẹo săn hũ.",
+      "representativeQueries": [
+        "đánh giá sảnh pg 79king – đỉnh cao nổ hũ đồ họa 3d hiện đại",
+        "đánh giá sảnh pg 79king – đỉnh cao nổ hũ đồ họa 3d hiện đại 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:the-thao:ca-cuoc-bong-da-79king",
+      "displayName": "Cá Cược Bóng Đá 79King – Bảng Kèo Sôi Động Mọi Giải Đấu",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/the-thao/ca-cuoc-bong-da-79king.html",
+      "description": "Khám phá sảnh Cá cược bóng đá tại 79King với đầy đủ giải đấu lớn nhỏ, đa dạng kèo châu Á, châu Âu, Tài Xỉu và giao diện theo dõi trực quan.",
+      "representativeQueries": [
+        "cá cược bóng đá 79king – bảng kèo sôi động mọi giải đấu",
+        "cá cược bóng đá 79king – bảng kèo sôi động mọi giải đấu 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:the-thao:kinh-nghiem-soi-keo-the-thao-79king",
+      "displayName": "Kinh Nghiệm Soi Kèo Thể Thao 79King – Phân Tích Chuẩn & Giữ Vốn Bền",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/the-thao/kinh-nghiem-soi-keo-the-thao-79king.html",
+      "description": "Tổng hợp 4 nguyên tắc soi kèo thể thao hiệu quả tại 79King: đọc biến động tỷ lệ, đánh giá đội hình ra sân và phân bổ ngân sách an toàn.",
+      "representativeQueries": [
+        "kinh nghiệm soi kèo thể thao 79king – phân tích chuẩn & giữ vốn bền",
+        "kinh nghiệm soi kèo thể thao 79king – phân tích chuẩn & giữ vốn bền 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:the-thao:the-thao-dien-tu-esports-79king",
+      "displayName": "Thể Thao Điện Tử Esports 79King – Sân Chơi Hiện Đại Cho Game Thủ",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/the-thao/the-thao-dien-tu-esports-79king.html",
+      "description": "Khám phá sảnh Thể thao điện tử Esports tại 79King với đầy đủ giải đấu Liên Minh Huyền Thoại, Dota 2, CS2, Valorant cùng hệ thống kèo trực tiếp kịch tính.",
+      "representativeQueries": [
+        "thể thao điện tử esports 79king – sân chơi hiện đại cho game thủ",
+        "thể thao điện tử esports 79king – sân chơi hiện đại cho game thủ 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:tin-tuc:79king-co-an-toan-khong",
+      "displayName": "79King Có An Toàn Không? Hé Lộ Sự Thật Về Nhà Cái Này",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/tin-tuc/79king-co-an-toan-khong.html",
+      "description": "79King có an toàn không là một trong những mối lo ngại phổ biến của game thủ. Tìm hiểu nguyên nhân xuất hiện tin đồn, lịch sử hoạt động, hình thức giao dịch và chính sách bảo mật của 79King.",
+      "representativeQueries": [
+        "79king có an toàn không? hé lộ sự thật về nhà cái này",
+        "79king có an toàn không? hé lộ sự thật về nhà cái này 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:tin-tuc:chinh-sach-hoan-tra-79king",
+      "displayName": "Chính Sách Hoàn Trả 79King",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/tin-tuc/chinh-sach-hoan-tra-79king.html",
+      "description": "79King và chính sách hoàn trả không giới hạn lên tới 1.5%. Tìm hiểu bảng tỷ lệ hoàn trả từng sảnh theo mức đặt cược, quy định và cách nhận thưởng nhanh chóng.",
+      "representativeQueries": [
+        "chính sách hoàn trả 79king",
+        "chính sách hoàn trả 79king 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:tin-tuc:co-che-hoat-dong-tool-hack-79king",
+      "displayName": "Cơ Chế Hoạt Động Của Tool Hack 79King – Cập Nhật Bản Tool Hack 2026",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/tin-tuc/co-che-hoat-dong-tool-hack-79king.html",
+      "description": "Tool hack là công cụ được quảng cáo sử dụng thủ thuật lập trình để can thiệp vào thuật toán game tại 79King. Tìm hiểu tổng quan cơ chế hoạt động, cách tải trên Android/iOS và các lưu ý quan trọng.",
+      "representativeQueries": [
+        "cơ chế hoạt động của tool hack 79king – cập nhật bản tool hack 2026",
+        "cơ chế hoạt động của tool hack 79king – cập nhật bản tool hack 2026 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:xo-so:kinh-nghiem-choi-xo-so-79king",
+      "displayName": "Kinh Nghiệm Chơi Xổ Số 79King – Theo Dõi Thống Kê & Giữ Kỷ Luật Vốn",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/xo-so/kinh-nghiem-choi-xo-so-79king.html",
+      "description": "Tổng hợp kinh nghiệm theo dõi bảng thống kê kết quả, ghi chép dữ liệu và quản lý ngân sách khi tham gia chuyên mục Xổ số 79King.",
+      "representativeQueries": [
+        "kinh nghiệm chơi xổ số 79king – theo dõi thống kê & giữ kỷ luật vốn",
+        "kinh nghiệm chơi xổ số 79king – theo dõi thống kê & giữ kỷ luật vốn 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:xo-so:xo-so-3-mien-79king",
+      "displayName": "Xổ Số 3 Miền 79King – Đầy Đủ Đài Quay, Trả Thưởng Minh Bạch",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/xo-so/xo-so-3-mien-79king.html",
+      "description": "Khám phá chuyên mục Xổ số 3 miền tại 79King: Bắc – Trung – Nam đầy đủ đài quay, cách tính thưởng minh bạch và lưu ý vào tiền hợp lý cho người mới.",
+      "representativeQueries": [
+        "xổ số 3 miền 79king – đầy đủ đài quay, trả thưởng minh bạch",
+        "xổ số 3 miền 79king – đầy đủ đài quay, trả thưởng minh bạch 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:xo-so:xo-so-keno-vietlott-79king",
+      "displayName": "Xổ Số Keno & Vietlott 79King – Mở Thưởng Liên Tục, Săn Giải Giá Trị Cao",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/xo-so/xo-so-keno-vietlott-79king.html",
+      "description": "Khám phá chuyên mục Xổ số Keno và Vietlott tại 79King: cách chọn số dễ hiểu, nhịp mở thưởng linh hoạt và lưu ý quản lý ngân sách cho người mới.",
+      "representativeQueries": [
+        "xổ số keno & vietlott 79king – mở thưởng liên tục, săn giải giá trị cao",
+        "xổ số keno & vietlott 79king – mở thưởng liên tục, săn giải giá trị cao 79king"
+      ]
+    },
+    {
+      "identifier": "urn:air:79king.ai:page:xo-so:xo-so-sieu-toc-79king",
+      "displayName": "Xổ Số Siêu Tốc 79King – Nhịp Quay Liên Tục, Thao Tác Nhanh Gọn",
+      "type": "application/agent-card+json",
+      "url": "https://79king.ai/xo-so/xo-so-sieu-toc-79king.html",
+      "description": "Tìm hiểu cách chơi Xổ số siêu tốc tại 79King: nhịp quay liên tục, thao tác nhanh trên điện thoại và cách kiểm soát vốn khi chơi nhanh.",
+      "representativeQueries": [
+        "xổ số siêu tốc 79king – nhịp quay liên tục, thao tác nhanh gọn",
+        "xổ số siêu tốc 79king – nhịp quay liên tục, thao tác nhanh gọn 79king"
       ]
     }
   ]
