@@ -77,19 +77,152 @@ ul li {
   padding: 15px;
 }
 
-#header .hIm02 {
-  display: flex;
-  justify-content: flex-end;
-  width: 100%;
+/* Nút bấm CSKH 24/7 động nổi bật trong .hIm02 */
+#header .hIm02 a.btn-cskh-247 {
+  margin-left: 100px; /* Dời nút sang trái để không che logo, có thể tăng lên -16px hoặc -20px nếu muốn nhích thêm */
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: auto;
+  min-width: 195px;
+  padding: 20px 40px;
+  border-radius: 999px;
+  border: 2px solid #fff3a1;
+  background: linear-gradient(135deg, #ed1b1c 0%, #b91c1c 55%, #ff512f 100%);
+  color: #f4fe65;
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: nowrap;
+  overflow: hidden;
+  box-shadow:
+    0 6px 18px rgba(237, 27, 28, 0.45),
+    0 0 0 0 rgba(255, 235, 59, 0.75);
+  animation:
+    cskhPulseRing 1.9s infinite,
+    cskhFloat 2.6s ease-in-out infinite;
+  transition:
+    transform 0.22s ease,
+    box-shadow 0.22s ease,
+    filter 0.22s ease;
 }
 
-#header .hIm02 a {
-  background-color: #ffffff;
-  border-radius: 35px;
+/* Hiệu ứng vệt sáng lướt qua nút */
+#header .hIm02 a.btn-cskh-247::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 65%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.55),
+    transparent
+  );
+  transform: skewX(-24deg);
+  animation: cskhShine 2.8s infinite;
 }
 
-#header .hIm02 img {
-  display: block;
+#header .hIm02 a.btn-cskh-247:hover {
+  transform: translateY(-2px) scale(1.04);
+  filter: brightness(1.06);
+  color: #fff9b0;
+  box-shadow:
+    0 10px 24px rgba(237, 27, 28, 0.6),
+    0 0 16px rgba(255, 243, 161, 0.85);
+}
+
+#header .hIm02 a.btn-cskh-247:active {
+  transform: scale(0.97);
+}
+
+/* Chấm báo trực tuyến 24/7 nhấp nháy */
+#header .hIm02 .cskh-dot {
+  position: relative;
+  z-index: 1;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background-color: #7dff8b;
+  box-shadow: 0 0 14px #7dff8b;
+  animation: cskhBlink 1.2s infinite alternate;
+}
+
+#header .hIm02 .cskh-label {
+  position: relative;
+  z-index: 1;
+  line-height: 1;
+}
+
+@keyframes cskhPulseRing {
+  0% {
+    box-shadow:
+      0 6px 18px rgba(237, 27, 28, 0.45),
+      0 0 0 0 rgba(255, 235, 59, 0.75);
+  }
+  70% {
+    box-shadow:
+      0 6px 18px rgba(237, 27, 28, 0.45),
+      0 0 0 10px rgba(255, 235, 59, 0);
+  }
+  100% {
+    box-shadow:
+      0 6px 18px rgba(237, 27, 28, 0.45),
+      0 0 0 0 rgba(255, 235, 59, 0);
+  }
+}
+
+@keyframes cskhFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-2px);
+  }
+}
+
+@keyframes cskhShine {
+  0%,
+  65% {
+    left: -120%;
+  }
+  100% {
+    left: 150%;
+  }
+}
+
+@keyframes cskhBlink {
+  0% {
+    opacity: 0.45;
+    transform: scale(0.85);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
+
+@media screen and (max-width: 767.98px) {
+  #header .hIm02 a.btn-cskh-247 {
+    width: auto;
+    min-width: 118px;
+    padding: 16px 26px;
+    font-size: 24px;
+    gap: 12px;
+    border-width: 1.5px;
+  }
+
+  #header .hIm02 .cskh-dot {
+    width: 10px;
+    height: 10px;
+  }
 }
 
 /* ==========================================================================
@@ -1474,8 +1607,19 @@ ul li {
   justify-content: center;
   margin: 0 0 8px;
 }
+#footer .after-about-extra .dmca-badge {
+  display: flex;
+  justify-content: center;
+  margin: 0 0 8px;
+}
 
 #footer .after-about-extra .footer-about-logo img {
+  display: block;
+  width: 150px;
+  max-width: 100%;
+  height: auto;
+}
+#footer .after-about-extra .dmca-badge img {
   display: block;
   width: 150px;
   max-width: 100%;
@@ -1484,6 +1628,9 @@ ul li {
 
 @media (max-width: 767.98px) {
   #footer .after-about-extra .footer-about-logo img {
+    width: 120px;
+  }
+  #footer .after-about-extra .dmca-badge img {
     width: 120px;
   }
 }
