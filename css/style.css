@@ -248,9 +248,11 @@ ul li {
 }
 
 #main h2 {
-  margin-bottom: 17px;
+  width: fit-content;
+  margin-bottom: 17px auto;
   text-align: center;
   position: absolute;
+  max-width: 100%;
   top: -28px;
   left: 50%;
   transform: translateX(-50%);
@@ -588,7 +590,7 @@ ul li {
 
 #banner-pc-list {
   /* Điều chỉnh padding để các banner không bị dính vào border của #mainlow */
-  padding: 10px 10px 20px 10px;
+  padding: 0px 10px 0px 10px;
   background-color: #8cd0cf; /* Có thể đặt nền trắng cho riêng khu vực banner */
 }
 
@@ -646,7 +648,7 @@ ul li {
 
 #container-social {
   /* Đảm bảo khối này không có padding top không cần thiết */
-  padding: 0;
+  padding: 0px 10px 0px 10px;
 }
 
 #main-social {
@@ -660,7 +662,7 @@ ul li {
 
   box-sizing: border-box;
   overflow: hidden;
-  padding: 22px 13px 22px 20px;
+  padding: 0px 13px 0px 20px;
 }
 
 #main-social h2 {
