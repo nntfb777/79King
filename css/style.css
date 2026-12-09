@@ -450,29 +450,30 @@ ul li {
 }
 
 #main #conts .refresh {
-  margin: 0 auto;
+  position: relative;
+  z-index: 20;
+  margin: 0 auto 14px;
   width: 130px;
 }
 
 #main #conts .refresh a {
   position: relative;
+  z-index: 21;
   overflow: hidden;
+  display: block;
   color: #f4f45a;
   font-size: 16px;
   line-height: 38px;
   text-align: center;
   font-weight: bold;
-  display: block;
-  margin-bottom: 15px;
+  text-decoration: none;
   background: linear-gradient(135deg, #5fa78e 0%, #44856e 100%);
   border: 1px solid #671623;
   border-radius: 8px;
   box-shadow: 0 4px 12px rgba(95, 167, 142, 0.28);
-  transition:
-    color 0.2s ease,
-    background 0.2s ease,
-    transform 0.2s ease,
-    box-shadow 0.2s ease;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
 }
 
 #main #conts .refresh a::after {
@@ -522,41 +523,98 @@ ul li {
     transform: scale(1.35);
   }
 }
+/* Đặt SAU rule #conts .linkUl li a để ẩn nút mobile trên máy tính */
+#conts .linkUl li a.mobile-link-btn {
+  display: none;
+}
 
 @media screen and (max-width: 767.98px) {
   #conts .linkUl li {
-    gap: 5px;
-    padding: 6px;
+    gap: 6px;
+    padding: 6px 8px;
     margin-bottom: 10px;
   }
 
   #conts .linkUl li .txt {
-    flex: 0 0 52px;
-    font-size: 11px;
-    height: 32px;
-    line-height: 32px;
+    flex: 0 0 54px;
+    font-size: 12px;
+    height: 34px;
+    line-height: 34px;
   }
 
   #conts .linkUl li img {
-    width: 20px;
-    height: 20px;
+    width: 22px;
+    height: 22px;
   }
 
-  #conts .linkUl li .web {
-    font-size: 12px;
-    height: 32px;
-    line-height: 32px;
+  /* Ẩn cả ô tên link rời (.web) VÀ nút Truy cập rời trên điện thoại */
+  #conts .linkUl li .web,
+  #conts .linkUl li a:not(.mobile-link-btn) {
+    display: none !important;
   }
 
-  #conts .linkUl li a {
-    flex: 0 0 78px;
-    font-size: 12px;
-    height: 32px;
-    line-height: 32px;
+  /* Chỉ giữ lại 1 ô gộp duy nhất bên phải */
+  #conts .linkUl li a.mobile-link-btn {
+    position: relative;
+    z-index: 2;
+    overflow: hidden;
+    display: block !important;
+    flex: 1 1 auto;
+    min-width: 0;
+    width: auto;
+    height: 34px;
+    line-height: 34px;
+    padding: 0 10px;
+    color: #fefe5e;
+    font-size: 13px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    border-radius: 6px;
+    background: linear-gradient(180deg, #69b298 0%, #5fa78e 100%);
+    border: 1px solid #671623;
+    box-shadow:
+      0 3px 8px rgba(103, 22, 35, 0.18),
+      inset 0 1px 0 rgba(255, 255, 255, 0.35);
+    transition:
+      color 0.2s ease,
+      background 0.2s ease,
+      transform 0.2s ease,
+      box-shadow 0.2s ease;
+  }
+
+  #conts .linkUl li a.mobile-link-btn::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -130%;
+    width: 65%;
+    height: 100%;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(255, 255, 255, 0.6),
+      transparent
+    );
+    transform: skewX(-24deg);
+    animation: linkSweep 2.8s infinite ease-in-out;
+    pointer-events: none;
+  }
+
+  #conts .linkUl li a.mobile-link-btn:hover,
+  #conts .linkUl li a.mobile-link-btn:active {
+    color: #ed1b1c;
+    background: linear-gradient(180deg, #ffff99 0%, #fefe5e 100%);
+    font-weight: bold;
+    transform: scale(1.02);
+    box-shadow: 0 5px 12px rgba(237, 27, 28, 0.25);
   }
 
   #conts .linkUl li .sparkle-dot {
-    right: 88px;
+    top: 5px;
+    right: 16px;
   }
 }
 /* Cột phải: Tải App */
