@@ -275,80 +275,290 @@ ul li {
   top: 49px;
   border-right: 1px dotted #671623;
 }
-
 #conts .linkUl {
-  margin-bottom: 10px;
+  margin-bottom: 14px;
+  padding: 0;
+  list-style: none;
 }
 
 #conts .linkUl li {
-  margin-bottom: 35px;
+  position: relative;
   overflow: hidden;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+  padding: 7px 10px;
+  border-radius: 10px;
+  background: linear-gradient(
+    135deg,
+    rgba(95, 167, 142, 0.16) 0%,
+    rgba(255, 255, 255, 0.78) 55%,
+    rgba(95, 167, 142, 0.22) 100%
+  );
+  border: 1px solid rgba(103, 22, 35, 0.28);
+  box-shadow: 0 4px 12px rgba(95, 167, 142, 0.18);
+  transition:
+    transform 0.22s ease,
+    box-shadow 0.22s ease,
+    border-color 0.22s ease;
 }
 
-#conts .linkUl li span {
-  margin: 1px 10px 0 0;
-  padding: 0 3px;
-  line-height: 34px;
-  float: left;
-  width: 294px;
-  color: #f9f95d;
+#conts .linkUl li:hover {
+  transform: translateY(-2px);
+  border-color: #671623;
+  box-shadow: 0 7px 18px rgba(95, 167, 142, 0.32);
+}
+
+/* Vệt ánh sáng chạy ngang qua dòng link */
+#conts .linkUl li::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -130%;
+  width: 55%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.68),
+    rgba(254, 254, 94, 0.35),
+    transparent
+  );
+  transform: skewX(-22deg);
+  animation: linkSweep 3.2s infinite ease-in-out;
+  pointer-events: none;
+  z-index: 3;
+}
+
+/* Điểm sáng lấp lánh nhỏ (tách riêng, KHÔNG dùng chung rule span) */
+#conts .linkUl li .sparkle-dot {
+  position: absolute;
+  top: 6px;
+  right: 126px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    #ffffff 20%,
+    #fff59d 70%,
+    transparent 100%
+  );
+  box-shadow:
+    0 0 8px #ffffff,
+    0 0 14px #fefe5e;
+  animation: linkSparkle 2s infinite ease-in-out;
+  pointer-events: none;
+  z-index: 4;
+}
+
+/* Chỉ áp dụng cho ô ms và ô tên miền */
+#conts .linkUl li .txt,
+#conts .linkUl li .web {
+  position: relative;
+  z-index: 2;
+  margin: 0;
+  padding: 0 6px;
+  height: 36px;
+  line-height: 36px;
   font-size: 13px;
-  background-color: #5fa78e;
+  font-weight: 700;
   border: 1px solid #671623;
+  border-radius: 6px;
   text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35);
 }
 
 #conts .linkUl li .txt {
-  width: 102px;
+  flex: 0 0 64px;
+  color: #ffffff;
+  background: linear-gradient(180deg, #4b8f78 0%, #3b7662 100%);
 }
 
 #conts .linkUl li img {
-  margin: 11px 9px 0 2px;
+  position: relative;
+  z-index: 2;
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  margin: 0;
   display: block;
-  float: left;
+  border-radius: 6px;
+}
+
+#conts .linkUl li .web {
+  flex: 1 1 auto;
+  min-width: 0;
+  color: #f9f95d;
+  background: linear-gradient(180deg, #6ab399 0%, #5fa78e 100%);
 }
 
 #conts .linkUl li a {
-  width: 123px;
+  position: relative;
+  z-index: 2;
+  overflow: hidden;
+  flex: 0 0 96px;
+  height: 36px;
+  line-height: 36px;
   display: block;
-  float: right;
   color: #fefe5e;
-  font-size: 16px;
-  line-height: 38px;
+  font-size: 14px;
+  font-weight: 700;
   text-align: center;
-  background-color: #5fa78e;
+  text-decoration: none;
+  border-radius: 6px;
+  background: linear-gradient(180deg, #69b298 0%, #5fa78e 100%);
   border: 1px solid #671623;
+  box-shadow:
+    0 3px 8px rgba(103, 22, 35, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  transition:
+    color 0.2s ease,
+    background 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+#conts .linkUl li a::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -130%;
+  width: 65%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.55),
+    transparent
+  );
+  transform: skewX(-24deg);
+  animation: linkSweep 2.8s infinite ease-in-out;
+  pointer-events: none;
 }
 
 #conts .linkUl li a:hover {
   color: #ed1b1c;
-  background-color: #fefe5e;
+  background: linear-gradient(180deg, #ffff99 0%, #fefe5e 100%);
   font-weight: bold;
+  transform: scale(1.03);
+  box-shadow: 0 5px 12px rgba(237, 27, 28, 0.25);
 }
 
 #main #conts .refresh {
   margin: 0 auto;
-  width: 110px;
+  width: 130px;
 }
 
 #main #conts .refresh a {
+  position: relative;
+  overflow: hidden;
   color: #f4f45a;
-  font-size: 17px;
+  font-size: 16px;
   line-height: 38px;
   text-align: center;
   font-weight: bold;
   display: block;
   margin-bottom: 15px;
-  background: #5fa78e;
-  border-radius: 3px;
+  background: linear-gradient(135deg, #5fa78e 0%, #44856e 100%);
+  border: 1px solid #671623;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(95, 167, 142, 0.28);
+  transition:
+    color 0.2s ease,
+    background 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+#main #conts .refresh a::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -130%;
+  width: 65%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.55),
+    transparent
+  );
+  transform: skewX(-24deg);
+  animation: linkSweep 3s infinite ease-in-out;
+  pointer-events: none;
 }
 
 #main #conts .refresh a:hover {
   color: #ed1b1c;
-  background: #fefe5e;
+  background: linear-gradient(180deg, #ffff99 0%, #fefe5e 100%);
   cursor: pointer;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(237, 27, 28, 0.25);
 }
 
+@keyframes linkSweep {
+  0%,
+  62% {
+    left: -130%;
+  }
+  100% {
+    left: 150%;
+  }
+}
+
+@keyframes linkSparkle {
+  0%,
+  100% {
+    opacity: 0.2;
+    transform: scale(0.75);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.35);
+  }
+}
+
+@media screen and (max-width: 767.98px) {
+  #conts .linkUl li {
+    gap: 5px;
+    padding: 6px;
+    margin-bottom: 10px;
+  }
+
+  #conts .linkUl li .txt {
+    flex: 0 0 52px;
+    font-size: 11px;
+    height: 32px;
+    line-height: 32px;
+  }
+
+  #conts .linkUl li img {
+    width: 20px;
+    height: 20px;
+  }
+
+  #conts .linkUl li .web {
+    font-size: 12px;
+    height: 32px;
+    line-height: 32px;
+  }
+
+  #conts .linkUl li a {
+    flex: 0 0 78px;
+    font-size: 12px;
+    height: 32px;
+    line-height: 32px;
+  }
+
+  #conts .linkUl li .sparkle-dot {
+    right: 88px;
+  }
+}
 /* Cột phải: Tải App */
 #main #sideBar {
   padding-top: 55px;
