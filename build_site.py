@@ -301,8 +301,28 @@ def sync_subpage_header(html_str: str) -> tuple[str, bool]:
     updated = html_str[: m.start()] + SUBPAGE_HEADER_HTML + html_str[end_idx:]
     return updated, updated != html_str
 
+def ensure_hreflang_tags(html_str: str, expected_full_url: str, logs: list[str]) -> str:
+    head_end = re.search(r"</head\s*>", html_str, flags=re.IGNORECASE)
+    if not head_end:
+        return html_str
+
+    href_tags: list[str] = []
+    if not re.search(r'<link\b[^>]*\bhreflang\s*=\s*["\']vi-VN["\']', html_str, flags=re.IGNORECASE):
+        href_tags.append(f'    <link rel="alternate" hreflang="vi-VN" href="{expected_full_url}" />')
+        logs.append(f"seo: thêm hreflang vi-VN -> {expected_full_url}")
+
+    if not re.search(r'<link\b[^>]*\bhreflang\s*=\s*["\']x-default["\']', html_str, flags=re.IGNORECASE):
+        href_tags.append(f'    <link rel="alternate" hreflang="x-default" href="{expected_full_url}" />')
+        logs.append(f"seo: thêm hreflang x-default -> {expected_full_url}")
+
+    if href_tags:
+        pos = head_end.start()
+        html_str = html_str[:pos] + "\n".join(href_tags) + "\n" + html_str[pos:]
+    return html_str
+
 
 def ensure_seo_head_tags(html_str: str, expected_full_url: str, meta: dict[str, str], logs: list[str]) -> str:
+    html_str = ensure_hreflang_tags(html_str, expected_full_url, logs)
     head_end = re.search(r"</head\s*>", html_str, flags=re.IGNORECASE)
     if not head_end:
         return html_str
