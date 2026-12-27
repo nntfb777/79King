@@ -29,7 +29,7 @@ CATEGORY_LABELS = {
 SUBPAGE_HEADER_HTML = """<div id="header">
   <div class="hBox clearfix">
     <div class="logo">
-      <a href="/index">
+      <a href="/">
         <img
           src="/images/index/logo.webp"
           alt="Logo 79King chính thức"
@@ -99,7 +99,7 @@ FOOTER_HTML = """<div id="footer">
           <div class="after-about-grid">
             <div class="after-about-col footer-col-about">
               <a
-                href="/index"
+                href="/"
                 class="footer-about-logo"
                 title="Trang chủ 79King"
               >
