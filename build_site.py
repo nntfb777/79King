@@ -150,7 +150,7 @@ FOOTER_HTML = """<div id="footer">
                 Minh
               </p>
               <p class="after-about-text">
-                Email: <a href="mailto:admin@79king.ai">admin@79king.ai</a>
+                Email: <!--email_off--><a href="mailto:admin@79king.ai">admin@79king.ai</a><!--/email_off-->
               </p>
               <p class="after-about-text">
                 <a href="/sitemap.xml">Sơ đồ trang web</a>
