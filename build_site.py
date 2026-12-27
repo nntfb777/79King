@@ -10,7 +10,7 @@ from urllib.parse import urljoin
 BASE_URL = "https://79king.ai"
 SKIP_DIRS = {".git", "node_modules", "__pycache__", ".wrangler", ".github"}
 ASSET_DIRS = ("css", "js", "images")
-EXCLUDE_FROM_SITEMAP = {"_template-bai-viet.html", "bai-viet-mau.html", "dmca-validation.html"}
+EXCLUDE_FROM_SITEMAP = {"_template-bai-viet", "bai-viet-mau", "dmca-validation"}
 
 CATEGORY_LABELS = {
     "chuyen-muc": "Chuyên mục",
@@ -29,7 +29,7 @@ CATEGORY_LABELS = {
 SUBPAGE_HEADER_HTML = """<div id="header">
   <div class="hBox clearfix">
     <div class="logo">
-      <a href="/index.html">
+      <a href="/index">
         <img
           src="/images/index/logo.webp"
           alt="Logo 79King chính thức"
@@ -57,34 +57,34 @@ FOOTER_HTML = """<div id="footer">
         <nav class="footer-seo-links" aria-label="Liên kết hữu ích">
           <ul>
             <li>
-              <a href="/ho-tro/ve-chung-toi.html" title="Về Chúng Tôi - 79King"
+              <a href="/ho-tro/ve-chung-toi" title="Về Chúng Tôi - 79King"
                 >Về Chúng Tôi</a
               >
             </li>
             <li>
               <a
-                href="/ho-tro/doi-tac-hop-tac.html"
+                href="/ho-tro/doi-tac-hop-tac"
                 title="Đối Tác Hợp Tác 79King"
                 >Đối Tác Hợp Tác</a
               >
             </li>
             <li>
               <a
-                href="/ho-tro/huong-dan-gui-tien.html"
+                href="/ho-tro/huong-dan-gui-tien"
                 title="Hướng Dẫn Gửi Tiền 79King"
                 >Gửi Tiền Như Nào</a
               >
             </li>
             <li>
               <a
-                href="/ho-tro/huong-dan-rut-tien.html"
+                href="/ho-tro/huong-dan-rut-tien"
                 title="Hướng Dẫn Rút Tiền 79King"
                 >Rút Tiền Như Nào</a
               >
             </li>
             <li>
               <a
-                href="/ho-tro/lien-he.html"
+                href="/ho-tro/lien-he"
                 title="Liên Hệ Với Chúng Tôi - 79King"
                 >Liên Hệ Với Chúng Tôi</a
               >
@@ -99,7 +99,7 @@ FOOTER_HTML = """<div id="footer">
           <div class="after-about-grid">
             <div class="after-about-col footer-col-about">
               <a
-                href="/index.html"
+                href="/index"
                 class="footer-about-logo"
                 title="Trang chủ 79King"
               >
@@ -133,13 +133,13 @@ FOOTER_HTML = """<div id="footer">
             <div class="after-about-col footer-col-products">
               <h3 class="after-about-title">SẢN PHẨM 79KING</h3>
               <ul class="after-about-list">
-                <li><a href="/chuyen-muc/casino.html">Casino 79King</a></li>
-                <li><a href="/chuyen-muc/no-hu.html">Nổ hũ 79King</a></li>
-                <li><a href="/chuyen-muc/the-thao.html">Thể thao 79King</a></li>
-                <li><a href="/chuyen-muc/ban-ca.html">Bắn Cá 79King</a></li>
-                <li><a href="/chuyen-muc/game-bai.html">Game bài 79King</a></li>
-                <li><a href="/chuyen-muc/da-ga.html">Đá gà 79King</a></li>
-                <li><a href="/chuyen-muc/xo-so.html">Xổ số 79King</a></li>
+                <li><a href="/chuyen-muc/casino">Casino 79King</a></li>
+                <li><a href="/chuyen-muc/no-hu">Nổ hũ 79King</a></li>
+                <li><a href="/chuyen-muc/the-thao">Thể thao 79King</a></li>
+                <li><a href="/chuyen-muc/ban-ca">Bắn Cá 79King</a></li>
+                <li><a href="/chuyen-muc/game-bai">Game bài 79King</a></li>
+                <li><a href="/chuyen-muc/da-ga">Đá gà 79King</a></li>
+                <li><a href="/chuyen-muc/xo-so">Xổ số 79King</a></li>
               </ul>
             </div>
 
@@ -168,7 +168,7 @@ FOOTER_HTML = """<div id="footer">
 
 def collect_html_files(root: Path) -> list[Path]:
     return sorted(
-        p for p in root.rglob("*.html") if not any(part in SKIP_DIRS for part in p.parts)
+        p for p in root.rglob("*") if not any(part in SKIP_DIRS for part in p.parts)
     )
 
 
@@ -386,7 +386,7 @@ def process_html_file(
     logs: list[str] = []
     html_str = file_path.read_text(encoding="utf-8")
     rel_posix = file_path.relative_to(root).as_posix()
-    is_index = rel_posix == "index.html"
+    is_index = rel_posix == "index"
     expected_full_url = f"{BASE_URL}/" if is_index else f"{BASE_URL}/{rel_posix}"
 
     old_cskh = "https://telegram.me/CSKH24H79KING"
@@ -428,7 +428,7 @@ def process_html_file(
     html_str = asset_pat.sub(_fix_asset, html_str)
 
     link_pat = re.compile(
-        r"""(?P<prefix>\bhref\s*=\s*["'])(?P<val>(?!https?://|//|mailto:|tel:|#)(?:\.\./|/)*[a-zA-Z0-9_./-]+\.html)(?P<anchor>#[^"']*)?(?P<suffix>["'])""",
+        r"""(?P<prefix>\bhref\s*=\s*["'])(?P<val>(?!https?://|//|mailto:|tel:|#)(?:\.\./|/)*[a-zA-Z0-9_./-]+\)(?P<anchor>#[^"']*)?(?P<suffix>["'])""",
         re.IGNORECASE,
     )
 
@@ -490,7 +490,7 @@ def process_html_file(
                 if len(steps) >= 3 and isinstance(steps[1], dict):
                     parent_dir = file_path.parent.name
                     if parent_dir in category_dirs:
-                        expected_cat_url = f"{BASE_URL}/chuyen-muc/{parent_dir}.html"
+                        expected_cat_url = f"{BASE_URL}/chuyen-muc/{parent_dir}"
                         if steps[1].get("item") != expected_cat_url:
                             old_cat = steps[1].get("item")
                             steps[1]["item"] = expected_cat_url
@@ -520,7 +520,7 @@ def generate_sitemap_xml(root: Path, html_files: list[Path]) -> str:
         if p.name in EXCLUDE_FROM_SITEMAP:
             continue
         rel_posix = p.relative_to(root).as_posix()
-        if rel_posix == "index.html":
+        if rel_posix == "index":
             loc = f"{BASE_URL}/"
             priority = "1.0"
         else:
@@ -548,7 +548,7 @@ def generate_ai_catalog_json(root: Path, html_files: list[Path], meta_map: dict[
             "displayName": "79King Official Landing Page",
             "type": "application/agent-card+json",
             "url": f"{BASE_URL}/",
-            "description": meta_map.get("index.html", {}).get("description")
+            "description": meta_map.get("index", {}).get("description")
             or "Trang chủ cung cấp link truy cập tốc độ cao, tải app và hỗ trợ chính thức của 79King.",
             "representativeQueries": [
                 "link vào 79king chính thức",
@@ -562,10 +562,10 @@ def generate_ai_catalog_json(root: Path, html_files: list[Path], meta_map: dict[
         if p.name in EXCLUDE_FROM_SITEMAP:
             continue
         rel_posix = p.relative_to(root).as_posix()
-        if rel_posix == "index.html":
+        if rel_posix == "index":
             continue
         m = meta_map.get(rel_posix, {})
-        slug_id = rel_posix.replace(".html", "").replace("/", ":")
+        slug_id = rel_posix.replace("", "").replace("/", ":")
         title_or_name = m.get("name") or rel_posix
         desc = m.get("description") or f"{title_or_name} tại 79King."
         entries.append(
@@ -595,7 +595,7 @@ def generate_llms_txt(root: Path, html_files: list[Path], meta_map: dict[str, di
         if p.name in EXCLUDE_FROM_SITEMAP:
             continue
         rel_posix = p.relative_to(root).as_posix()
-        if rel_posix == "index.html":
+        if rel_posix == "index":
             continue
         folder = p.parent.name if p.parent != root else "root"
         label = meta_map.get(rel_posix, {}).get("name") or rel_posix
@@ -710,7 +710,7 @@ def main() -> None:
 
     print(
         f"Thư mục: {root}\n"
-        f"Tổng file .html: {len(html_files)} | Mode: {args.mode} | "
+        f"Tổng file : {len(html_files)} | Mode: {args.mode} | "
         f"Header subpage: {'ON' if args.sync_header else 'OFF'} | Footer: {'ON' if sync_footer else 'OFF'}\n"
     )
 
